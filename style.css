@@ -20,6 +20,51 @@ top:0;
 font-family:Orbitron;
 font-size:28px;
 color:#00f0ff;
+  /* MOBILE FIX */
+
+@media (max-width:768px){
+
+header{
+flex-direction:column;
+text-align:center;
+}
+
+nav{
+margin-top:10px;
+}
+
+nav a{
+display:block;
+margin:10px 0;
+}
+
+.hero h2{
+font-size:28px;
+padding:0 10px;
+}
+
+.hero p{
+padding:0 10px;
+}
+
+.grid{
+grid-template-columns:1fr;
+}
+
+.board-grid{
+flex-direction:column;
+}
+
+.stats-grid{
+flex-direction:column;
+gap:30px;
+}
+
+section{
+padding:60px 15px;
+}
+
+}
 }
 
 nav a{
@@ -186,3 +231,4 @@ padding:10px;
 margin-top:10px;
 border-radius:6px;
 }
+
